@@ -11,3 +11,16 @@ and building intelligent systems.
 Currently learning Machine Learning, Data Analysis
 and Python development.
 
+ ## 🛠️ Tech Stack
+
+### Languages
+[![My Skills](https://skillicons.dev/icons?i=python,java,cpp,js,html,css)](https://skillicons.dev)
+
+### Machine Learning & Data Science
+[![My Skills](https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib)](https://skillicons.dev)
+
+### Databases
+[![My Skills](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
+
+### Tools & Platforms
+[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,linux,jupyter)](https://skillicons.dev)
