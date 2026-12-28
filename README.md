@@ -17,7 +17,7 @@ and Python development.
 [![My Skills](https://skillicons.dev/icons?i=python,java,cpp)](https://skillicons.dev)
 
 ### Machine Learning & Data Science
-[![My Skills](https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=sklearn)](https://skillicons.dev)
 
 ### Databases
 [![My Skills](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
