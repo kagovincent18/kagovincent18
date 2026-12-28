@@ -14,7 +14,7 @@ and Python development.
  ## 🛠️ Tech Stack
 
 ### Languages
-[![My Skills](https://skillicons.dev/icons?i=python,java,cpp,js,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,java,cpp)](https://skillicons.dev)
 
 ### Machine Learning & Data Science
 [![My Skills](https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib)](https://skillicons.dev)
@@ -24,3 +24,6 @@ and Python development.
 
 ### Tools & Platforms
 [![My Skills](https://skillicons.dev/icons?i=git,github,vscode,linux,jupyter)](https://skillicons.dev)
+
+### Web Development
+[![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
